@@ -1,6 +1,6 @@
 [tool.poetry]
 name = "gmsg"
-version = "0.1.7"
+version = "0.1.8"
 description = "Generates git commit messages for you using AI."
 authors = ["Shiyan Shirani <shiyan99s@gmail.com>"]
 license = "MIT"
